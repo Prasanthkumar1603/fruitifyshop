@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Your cart | Fruitify</title>
+<meta name="description" content="Your Fruitify cart.">
+<meta name="theme-color" content="#0b5d1e">
+<link rel="icon" href="assets/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script>document.documentElement.className='js';try{if(sessionStorage.getItem('seen'))document.documentElement.className='js seen'}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="loader"><img src="assets/images/logo-small.webp" alt="Loading"></div>
+<div class="bar">Free delivery over ₹799. Use FRESH10 for 10% off.</div>
+
+<header>
+  <a class="logo" href="index.html"><img src="assets/images/logo-small.webp" alt="Fruitify home" width="360" height="213"></a>
+  <nav id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="category.html">Categories</a>
+    <a href="about.html">About</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="tools">
+    <form class="search" action="shop.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l4.500 4.500"/></svg><input name="q" type="search" placeholder="Search fruit" aria-label="Search fruit"></form>
+    <button id="account">Account</button>
+    <a class="icon" href="wishlist.html" aria-label="Saved fruit"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.500-4.600-7.500-10.200A4.300 4.300 0 0 1 12 7.300a4.300 4.300 0 0 1 7.500 2.500C19.500 15.400 12 20 12 20z"/></svg><span class="badge" data-wc>0</span></a>
+    <a class="icon" href="cart.html" aria-label="Cart"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.500l2.200 11h10l2.300-8H6.200"/><circle cx="9" cy="19.500" r="1.300"/><circle cx="16.500" cy="19.500" r="1.300"/></svg><span class="badge" data-count>0</span></a>
+  </div>
+  <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</header>
+
+<main id="main">
+<section>
+  <h1>Your cart</h1>
+  <div class="basket">
+    <div><div id="lines"></div>
+      <form id="coupon"><input name="code" placeholder="Coupon code" aria-label="Coupon code" autocomplete="off"><button>Apply</button></form>
+      <div id="sum"></div></div>
+    <form class="stack" id="order">
+      <h2 style="font-size:1.6rem">Delivery address</h2>
+      <label>Full name<input name="name" required autocomplete="name"></label>
+      <label>Phone number<input name="phone" type="tel" required pattern="[0-9+ ]{10,15}" title="10 to 15 digits" autocomplete="tel"></label>
+      <label>House, street, area<textarea name="address" required autocomplete="street-address"></textarea></label>
+      <div class="two"><label>Town or city<input name="city" required autocomplete="address-level2"></label><label>PIN code<input name="pin" required pattern="[0-9]{6}" title="6 digits" inputmode="numeric" maxlength="6" autocomplete="postal-code"></label></div>
+      <label>Delivery note (optional)<input name="note"></label>
+      <button class="btn alt">Send order on WhatsApp</button>
+      <p class="small">WhatsApp opens with your order. Press send there. No payment is taken here.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<div class="footline"><div class="awning"></div></div>
+<footer>
+  <div class="cols">
+    <div><img class="logo-foot" src="assets/images/logo-small.webp" alt="Fruitify" width="360" height="213" loading="lazy"><p>Fresh fruit, picked with care and packed for your table.</p></div>
+    <div><h3>Shop</h3><a href="shop.html">All fruit</a><a href="category.html">Categories</a><a href="wishlist.html">Wishlist</a><a href="cart.html">Cart</a><a href="checkout.html">Checkout</a></div>
+    <div><h3>Help</h3><a href="about.html">About us</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+    <div><h3>Visit the shop</h3><p data-shop="address"></p><p data-shop="hours"></p><a data-tel href="contact.html"><span data-shop="phone"></span></a><a data-directions href="contact.html">Get directions</a></div>
+  </div>
+</footer>
+
+<!-- Bottom navigation bar: shows on phones and tablets -->
+<nav class="tabbar" aria-label="Quick links">
+  <a href="index.html"><i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg></i>Home</a>
+  <a href="shop.html"><i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8c-2-2-7-1.500-7 4 0 4.500 3 8 5 8 1 0 1.300-.5 2-.5s1 .5 2 .5c2 0 5-3.500 5-8 0-5.500-5-6-7-4zM12 8c0-2 1-4 3-5"/></svg></i>Shop</a>
+  <a class="mid" href="cart.html" aria-current="page"><i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.500l2.200 11h10l2.300-8H6.200"/><circle cx="9" cy="19.500" r="1.300"/><circle cx="16.500" cy="19.500" r="1.300"/></svg><span class="badge" data-count>0</span></i>Cart</a>
+  <a href="wishlist.html"><i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.500-4.600-7.500-10.200A4.300 4.300 0 0 1 12 7.300a4.300 4.300 0 0 1 7.500 2.500C19.500 15.400 12 20 12 20z"/></svg><span class="badge" data-wc>0</span></i>Saved</a>
+  <a href="contact.html"><i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.300-7-11.500a7 7 0 0 1 14 0C19 14.700 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg></i>Visit us</a>
+</nav>
+
+<div id="toast" role="status"></div>
+<button id="top" aria-label="Back to top"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<script src="js/shop-info.js"></script>
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/wishlist.js"></script>
+<script src="js/main.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>

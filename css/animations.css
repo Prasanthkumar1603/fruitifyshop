@@ -1,0 +1,21 @@
+.float{animation:f 6s ease-in-out infinite}
+@keyframes f{50%{transform:translateY(-14px) rotate(2deg)}}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+.js .reveal.in{opacity:1;transform:none}
+.btn{transition:background .2s,transform .2s}
+.btn:hover{background:#ff8126}.alt:hover{background:#0f7528}.line-btn:hover{background:var(--m)}
+.btn:active,.step button:active,.heart:active{transform:scale(.95)}
+.card:hover .photo img{transform:translateY(-6px) scale(1.05)}
+
+/* Logo screen: shown once per visit, never blocks the page for long */
+#loader{position:fixed;inset:0;background:#fff;z-index:99;display:none;place-items:center;transition:.4s}
+.js:not(.seen) #loader{display:grid;animation:gone 0s 2s forwards}
+#loader.done{opacity:0;visibility:hidden}
+@keyframes gone{to{visibility:hidden}}
+#loader img{width:200px}
+
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .reveal{opacity:1;transform:none}
+  .js:not(.seen) #loader{display:none}
+}
